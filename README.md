@@ -1,33 +1,41 @@
+# Ihababdelbasset Annaki
 
----
+**Ph.D. · Associate Professor of AI and Advanced Development · ESEF, Mohammed I University, Oujda, Morocco**
 
-### 🌟 **Ihababdelbasset ANNAKI** 🌟  
-**Ph.D. | Associate Professor | AI & VR Innovator**  
-[![GitHub Followers](https://img.shields.io/github/followers/thefledgedhurricane?label=Follow&style=social)](https://github.com/thefledgedhurricane)
+I develop representation learning methods for time series: finding hidden patterns in data without labels, applied in particular to human navigation in virtual reality.
 
----
+[Portfolio](https://thefledgedhurricane.github.io/) · [LinkedIn](https://www.linkedin.com/in/ihababdelbasset-annaki/) · [Email](mailto:iannaki.developer@gmail.com)
 
-#### 🔬 **Research Focus**  
-Revolutionizing neuroscience and education through Artificial Intelligence and Virtual Reality.  
+## Research
 
-#### 🌍 **Open to Collaboration**  
-Interdisciplinary projects that harness AI, Cloud Computing, and VR to deliver transformative solutions.  
+- Unsupervised clustering of time series and movement trajectories
+- Deep learning for assessing spatial navigation and vestibular disorders
+- Reinforcement learning for mobile robot navigation
+- AI applied to business
 
-#### 🎓 **Mentor**  
-Dedicated to guiding future innovators and fostering impactful interdisciplinary collaborations.
+### Selected publications
 
----
+- **2024** · [Overview of Data Augmentation Techniques in Time Series Analysis](https://doi.org/10.14569/IJACSA.2024.01501118) · *IJACSA*
+- **2024** · [Computational Analysis of Human Locomotor Patterns in Virtual Carpet Paradigm™ Using Ant Colony Algorithm](https://doi.org/10.1007/978-3-031-90921-4_40) · *LNNS*
+- **2023** · [Joint Unsupervised Deep Temporal Clustering for Modeling Human Behavior in Vestibular Dysfunction](https://doi.org/10.1007/978-3-031-29860-8_96) · *LNNS*
 
-### **📬 Contact Me**
-- **Email:** [iannaki.developer@gmail.com](mailto:iannaki.developer@gmail.com)  
-- **LinkedIn:** [Ihababdelbasset ANNAKI](https://www.linkedin.com/in/ihababdelbasset-annaki/)  
-- **Website:** [Portfolio](https://thefledgedhurricane.github.io/fr/)
+The full list is on my [portfolio](https://thefledgedhurricane.github.io/).
 
----
+## Teaching
 
-### **📊 GitHub Stats**
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thefledgedhurricane&show_icons=true&locale=en)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=thefledgedhurricane&show_icons=true&locale=en&layout=compact)
+Free course material in French on my [portfolio](https://thefledgedhurricane.github.io/enseignement/):
 
----
+- Artificial intelligence and machine learning
+- Extended reality (VR / AR)
+- Algorithms and programming, object-oriented programming
+- Web development and professional software development
 
+## Projects
+
+- [regimebench](https://github.com/thefledgedhurricane/regimebench) · a controlled benchmark for choosing the number of market regimes in financial time series
+- [journal-quality-analyzer](https://github.com/thefledgedhurricane/journal-quality-analyzer) · academic journal quality checks, including predatory journal detection
+- [the-1percent-baseline](https://github.com/thefledgedhurricane/the-1percent-baseline) · companion toolkit for my book *The 1% Baseline*
+
+## Collaboration and mentoring
+
+I'm open to interdisciplinary projects combining AI, cloud computing and VR, and I enjoy mentoring students and early-career data scientists.
